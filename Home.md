@@ -1,5 +1,5 @@
 ## Prerequisites to any build
-1. Bring along a PostgreSQL DB (I am using v11, managed offering from DigitalOcean.
+1. Bring along a PostgreSQL DB (I am using v11, managed offering from DigitalOcean).
 2. Set your environment variable as below
 3. For preparing the database execute `dbsetup.py`
 
