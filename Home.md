@@ -4,9 +4,13 @@
 3. For preparing the database execute `dbsetup.py`
 
 ## How to build with Docker
-You can clone the repo and use a `docker build .` with the packaged Docker build file. You just need to include environment variable in the build (before the CMD)
+You can clone the repo and use a `docker build .` with the packaged Docker build file. You just need to include environment variable in the build for the PostgreSQL and the Twilio details (before the CMD)
 
 `ENV FS_DB="postgres://username:password@database-host:5432/dbname?sslmode=require"`
+
+`ENV twilio_account_SID=token`
+
+`ENV twilio_auth_token=token`
 
 `docker build --tag facility-rating .`
 
